@@ -1,0 +1,103 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Design System/Colors" />
+
+# Цветовая палитра
+
+Библиотека компонентов использует единую цветовую систему на основе CSS переменных.
+
+## Основные цвета
+
+### Primary
+Основной цвет интерфейса.
+
+<div style="display: flex; gap: 16px; margin: 16px 0;">
+  <div style="width: 100px; height: 100px; background-color: var(--color-primary); border: 2px solid #fff;"></div>
+  <div>
+    <p><strong>--color-primary</strong></p>
+    <p>#006cbb</p>
+  </div>
+</div>
+
+### Neon
+Неоновый цвет для акцентов и границ в темной теме.
+
+<div style="display: flex; gap: 16px; margin: 16px 0;">
+  <div style="width: 100px; height: 100px; background-color: var(--color-neon); border: 2px solid #fff;"></div>
+  <div>
+    <p><strong>--color-neon</strong></p>
+    <p>#00ffff</p>
+  </div>
+</div>
+
+## Нейтральные цвета
+
+### White
+Белый цвет для текста и фона.
+
+<div style="display: flex; gap: 16px; margin: 16px 0;">
+  <div style="width: 100px; height: 100px; background-color: var(--color-white); border: 2px solid #000;"></div>
+  <div>
+    <p><strong>--color-white</strong></p>
+    <p>#fff</p>
+  </div>
+</div>
+
+### Gray
+Серый цвет для вторичного текста и плейсхолдеров.
+
+<div style="display: flex; gap: 16px; margin: 16px 0;">
+  <div style="width: 100px; height: 100px; background-color: var(--color-gray); border: 2px solid #000;"></div>
+  <div>
+    <p><strong>--color-gray</strong></p>
+    <p>#dfdfdf</p>
+  </div>
+</div>
+
+### Black
+Черный цвет для фона.
+
+<div style="display: flex; gap: 16px; margin: 16px 0;">
+  <div style="width: 100px; height: 100px; background-color: var(--color-black); border: 2px solid #fff;"></div>
+  <div>
+    <p><strong>--color-black</strong></p>
+    <p>#000</p>
+  </div>
+</div>
+
+## Семантические цвета
+
+### Success
+Цвет для успешных операций и положительных состояний.
+
+<div style="display: flex; gap: 16px; margin: 16px 0;">
+  <div style="width: 100px; height: 100px; background-color: var(--color-success); border: 2px solid #fff;"></div>
+  <div>
+    <p><strong>--color-success</strong></p>
+    <p>#01bd78</p>
+  </div>
+</div>
+
+### Error
+Цвет для ошибок и предупреждений.
+
+<div style="display: flex; gap: 16px; margin: 16px 0;">
+  <div style="width: 100px; height: 100px; background-color: var(--color-error); border: 2px solid #fff;"></div>
+  <div>
+    <p><strong>--color-error</strong></p>
+    <p>#d40019</p>
+  </div>
+</div>
+
+## Использование
+
+Все цвета доступны через CSS переменные и могут быть использованы в компонентах:
+
+```scss
+.my-component {
+  color: var(--color-neon);
+  background-color: var(--color-black);
+  border: 2px solid var(--color-neon);
+}
+```
+
